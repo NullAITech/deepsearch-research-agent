@@ -7,7 +7,7 @@
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Dependencies: Zero](https://img.shields.io/badge/dependencies-0-success.svg)](pyproject.toml)
-[![Zoth Studio Dossier](https://img.shields.io/badge/Zoth%20Studio-Dossier-D4AF37.svg)](https://zoth.nullai.tech/tools/deepsearch-research-agent)
+[![Zoth Studio Dossier](https://img.shields.io/badge/Zoth%20Studio-Dossier-D4AF37.svg)](https://zoth.tech/tools/deepsearch-research-agent)
 
 Zero-dependency multi-source deep research agent, Tree-of-Thought query planner, directed citation-provenance graph analyzer, cross-source contradiction detector, and dual-theme DeepSearch Studio built on the Python 3.9+ standard library. Ships with a hardened loopback REST + Web UI server on `127.0.0.1:8122`, a unified ZothOS CLI (`deepsearch-research-agent` / `deepsearch`), a Unicode `U+2800` Braille citation-DAG TUI, and a JSON-RPC 2.0 Model Context Protocol (MCP) server exposing 7 tools.
 
@@ -27,12 +27,12 @@ Engineered by Neal Frazier Tech ([`@1nc0gn30`](https://github.com/1nc0gn30)) •
 ## Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/deepsearch-research-agent.git
+git clone https://github.com/NullAITech/deepsearch-research-agent.git
 cd deepsearch-research-agent
 python3 server.py --host 127.0.0.1 --port 8122
 ```
 
-Open `http://127.0.0.1:8122` in your browser, or view the Zoth Studio v2 dossier at [`https://zoth.nullai.tech/tools/deepsearch-research-agent`](https://zoth.nullai.tech/tools/deepsearch-research-agent).
+Open `http://127.0.0.1:8122` in your browser, or view the Zoth Studio v2 dossier at [`https://zoth.tech/tools/deepsearch-research-agent`](https://zoth.tech/tools/deepsearch-research-agent).
 
 ---
 
